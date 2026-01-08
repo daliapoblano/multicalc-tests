@@ -24,7 +24,7 @@ function Form() {
         value={workingOperand}
         onChange={(e) => setWorkingOperand(e.target.value)}
       />
-      <button onClick={handleSubmit} disabled={workingOperand === ''}>
+      <button onClick={handleSubmit} disabled={Number(workingOperand === '')}>
         Submit
       </button>
     </form>
